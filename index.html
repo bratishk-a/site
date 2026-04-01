@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Домашняя WWW-страница</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="topbar">
+        <a class="logo" href="index.html">Akim<span>Site</span></a>
+        <nav class="main-nav">
+          <a href="index.html">Главная</a>
+          <a href="study.html">Учёба</a>
+          <a href="hobbies.html">Хобби</a>
+          <a href="contacts.html">Контакты</a>
+        </nav>
+      </div>
+      <div class="hero">
+        <div>
+          <p class="eyebrow">Лабораторная работа №5</p>
+          <h1>Домашняя WWW-страница с гиперссылками и изображениями</h1>
+          <p class="lead">Небольшой многостраничный сайт: главная страница, раздел про учёбу, раздел про интересы и страница контактов. Внутри есть ссылки между документами и якорные ссылки по разделам.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#about">Открыть разделы</a>
+            <a class="button" href="study.html">Перейти к странице «Учёба»</a>
+          </div>
+        </div>
+        <img class="hero-image" alt="Иллюстрация домашней страницы"
+          src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='420' viewBox='0 0 640 420'><rect width='640' height='420' rx='28' fill='%23ffffff'/><rect x='30' y='34' width='580' height='52' rx='16' fill='%23e9eefb'/><rect x='48' y='52' width='118' height='16' rx='8' fill='%233e63dd'/><rect x='30' y='112' width='350' height='250' rx='24' fill='%23f3f6fd'/><rect x='404' y='112' width='206' height='110' rx='24' fill='%23eef7ff'/><rect x='404' y='252' width='206' height='110' rx='24' fill='%23fff4e8'/><circle cx='493' cy='167' r='34' fill='%233e63dd'/><rect x='72' y='156' width='206' height='24' rx='12' fill='%231d2736'/><rect x='72' y='198' width='268' height='16' rx='8' fill='%238998aa'/><rect x='72' y='226' width='242' height='16' rx='8' fill='%238998aa'/><rect x='72' y='270' width='132' height='38' rx='18' fill='%233e63dd'/><rect x='436' y='284' width='98' height='16' rx='8' fill='%231d2736'/><rect x='436' y='314' width='136' height='14' rx='7' fill='%238998aa'/></svg>">
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section id="about" class="section-block">
+      <div class="section-title-row">
+        <h2>О сайте</h2>
+        <a href="#top">Наверх</a>
+      </div>
+      <p>Этот сайт сделан по заданию из лабораторной работы: подготовить несколько HTML-документов для домашней WWW-страницы и добавить картинки, а также гипертекстовые ссылки внутри документов и между ними.</p>
+      <div class="card-grid">
+        <article class="info-card">
+          <h3>Страница «Учёба»</h3>
+          <p>Информация о предметах, полезных навыках и учебных целях.</p>
+          <a href="study.html">Открыть страницу</a>
+        </article>
+        <article class="info-card">
+          <h3>Страница «Хобби»</h3>
+          <p>Любимые занятия, чтение, музыка и прогулки.</p>
+          <a href="hobbies.html">Открыть страницу</a>
+        </article>
+        <article class="info-card">
+          <h3>Страница «Контакты»</h3>
+          <p>Ссылки, навигация и форма обратной связи без отправки данных.</p>
+          <a href="contacts.html">Открыть страницу</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="features" class="section-block">
+      <div class="section-title-row">
+        <h2>Что реализовано</h2>
+        <a href="#gallery">К галерее</a>
+      </div>
+      <ul class="feature-list">
+        <li>несколько HTML-документов;</li>
+        <li>единый CSS-файл для оформления;</li>
+        <li>переходы между страницами;</li>
+        <li>якорные ссылки внутри страниц;</li>
+        <li>изображения, встроенные в HTML.</li>
+      </ul>
+    </section>
+
+    <section id="gallery" class="section-block">
+      <div class="section-title-row">
+        <h2>Мини-галерея</h2>
+        <a href="contacts.html">К контактам</a>
+      </div>
+      <div class="gallery">
+        <figure class="gallery-card">
+          <img alt="Учёба"
+            src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='260' viewBox='0 0 400 260'><rect width='400' height='260' rx='26' fill='%23eef7ff'/><rect x='56' y='52' width='126' height='156' rx='14' fill='%23ffffff' stroke='%233e63dd' stroke-width='4'/><rect x='88' y='38' width='126' height='156' rx='14' fill='%23dfe8ff'/><rect x='108' y='76' width='86' height='14' rx='7' fill='%233e63dd'/><rect x='108' y='104' width='66' height='10' rx='5' fill='%238998aa'/><rect x='108' y='124' width='78' height='10' rx='5' fill='%238998aa'/><circle cx='286' cy='112' r='42' fill='%23ffd166'/><rect x='250' y='172' width='88' height='16' rx='8' fill='%231d2736'/></svg>">
+          <figcaption>Раздел про учёбу и планы.</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img alt="Хобби"
+            src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='260' viewBox='0 0 400 260'><rect width='400' height='260' rx='26' fill='%23fff4e8'/><circle cx='102' cy='114' r='44' fill='%23ff8a5b'/><rect x='164' y='74' width='160' height='22' rx='11' fill='%231d2736'/><rect x='164' y='110' width='124' height='14' rx='7' fill='%238998aa'/><rect x='164' y='136' width='142' height='14' rx='7' fill='%238998aa'/><rect x='72' y='182' width='254' height='18' rx='9' fill='%23ffb36b'/></svg>">
+          <figcaption>Раздел про интересы и свободное время.</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img alt="Контакты"
+            src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='260' viewBox='0 0 400 260'><rect width='400' height='260' rx='26' fill='%23f3f6fd'/><rect x='58' y='60' width='284' height='144' rx='20' fill='%23ffffff' stroke='%233e63dd' stroke-width='4'/><path d='M72 84 L200 154 L328 84' fill='none' stroke='%233e63dd' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><rect x='110' y='178' width='180' height='14' rx='7' fill='%238998aa'/></svg>">
+          <figcaption>Раздел с навигацией и контактной информацией.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="top">
+    <div class="container footer-row">
+      <p>Сайт подготовлен в рамках лабораторной работы по HTML и CSS.</p>
+      <nav>
+        <a href="index.html">Главная</a>
+        <a href="study.html">Учёба</a>
+        <a href="hobbies.html">Хобби</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="subpage-header accent-cool">
+    <div class="container">
+      <div class="topbar">
+        <a class="logo" href="index.html">Akim<span>Site</span></a>
+        <nav class="main-nav">
+          <a href="index.html">Главная</a>
+          <a href="study.html">Учёба</a>
+          <a href="hobbies.html">Хобби</a>
+          <a href="contacts.html">Контакты</a>
+        </nav>
+      </div>
+      <h1>Страница «Контакты»</h1>
+      <p class="lead narrow">Финальный документ сайта с переходами на остальные страницы и якорем на форму.</p>
+      <nav class="anchor-nav">
+        <a href="#links">Ссылки</a>
+        <a href="#form">Форма</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section id="links" class="section-block">
+      <div class="section-title-row">
+        <h2>Навигационные ссылки</h2>
+        <a href="#form">К форме</a>
+      </div>
+      <div class="card-grid">
+        <article class="info-card"><h3>Главная страница</h3><p>Возврат к описанию сайта и мини-галерее.</p><a href="index.html">Открыть главную</a></article>
+        <article class="info-card"><h3>Страница «Учёба»</h3><p>Переход к разделу про предметы и учебные цели.</p><a href="study.html">Открыть «Учёба»</a></article>
+        <article class="info-card"><h3>Страница «Хобби»</h3><p>Переход к разделу про чтение, музыку и прогулки.</p><a href="hobbies.html">Открыть «Хобби»</a></article>
+      </div>
+    </section>
+
+    <section id="form" class="section-block two-col">
+      <div>
+        <h2>Форма обратной связи</h2>
+        <p>Ниже показан пример простой формы. Она нужна здесь как часть оформления домашней страницы.</p>
+        <form class="contact-form">
+          <label>Имя
+            <input type="text" placeholder="Введите имя">
+          </label>
+          <label>E-mail
+            <input type="email" placeholder="name@example.com">
+          </label>
+          <label>Сообщение
+            <textarea rows="5" placeholder="Напишите сообщение"></textarea>
+          </label>
+          <button type="button" class="button primary">Отправить</button>
+        </form>
+      </div>
+      <img class="side-image" alt="Письмо"
+        src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='520' height='320' viewBox='0 0 520 320'><rect width='520' height='320' rx='28' fill='%23eef7ff'/><rect x='84' y='70' width='352' height='180' rx='22' fill='%23ffffff' stroke='%233e63dd' stroke-width='4'/><path d='M104 94 L260 190 L416 94' fill='none' stroke='%233e63dd' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><circle cx='390' cy='110' r='28' fill='%23ffd166'/></svg>">
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>Конец сайта. Можно перейти на любую страницу через меню.</p>
+      <nav>
+        <a href="index.html">Главная</a>
+        <a href="study.html">Учёба</a>
+        <a href="hobbies.html">Хобби</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
